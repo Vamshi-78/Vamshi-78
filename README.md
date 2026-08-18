@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Vamshi Bandari 👋
 
-<!--
-**Vamshi-78/Vamshi-78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+B.Tech Computer Science student | Competitive programming enthusiast
+Building AI/ML and full-stack projects, improving problem-solving skills, and learning by doing. Always curious, always leveling up.
 
-Here are some ideas to get you started:
+## 🌐 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vamshi-bandari-10aa0732b/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2400032516@kluniversity.in)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## 📌 Featured Projects
+- **[backend](https://github.com/Vamshi-78/backend)** — Java
+- **[front-end](https://github.com/Vamshi-78/front-end)** — JavaScript
+- **[Habit-Tracker](https://github.com/Vamshi-78/Habit-Tracker)** — Habit tracker app to track daily work progress and stay consistent
+- **[neetcode-submissions](https://github.com/Vamshi-78/neetcode-submissions)** — My NeetCode.io problem submissions (Java)
+- **[Student-Course-Registration](https://github.com/Vamshi-78/Student-Course-Registration)** — JavaScript
+- **[LeetCode-Solutions](https://github.com/Vamshi-78/LeetCode-Solutions)** — My daily LeetCode submissions (Java)
